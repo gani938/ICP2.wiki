@@ -18,23 +18,4 @@ The web application takes two text fields, state code and city. On passing these
 ![output](https://github.com/gani938/ICP2/blob/master/documentation/output.PNG)
 
 ### Sample Code Snippet
-
-var app = angular.module('weatherApp', []);
-app.controller('weatherCtrl', function($scope, $http) {
-  $scope.weatherDetailsFn = function() {
-    var state = document.getElementById("state").value;
-    var city = document.getElementById("city").value;
-    var query = "http://api.wunderground.com/api/AIzaSyDOasu8dSjI5o39PEvS-Zy1UI8nJAt0WuU/conditions/q/" + state + "/" + city + ".json";
-    $http.get(query)
-    .then(function(response) {
-      var weatherData = response.data.current_observation;  
-      $scope.WeatherDetails = [];   
-      $scope.WeatherDetails.push({name:"temperature", value:weatherData.temperature_string});
-      $scope.WeatherDetails.push({name:"wind", value:weatherData.wind_string});
-      $scope.WeatherDetails.push({name:"pressure", value:weatherData.pressure_mb});
-      $scope.WeatherDetails.push({name:"humidity", value:weatherData.relative_humidity});          
-      return $scope.WeatherDetails;        
-    });    
-
-  }
-});
+![code](https://github.com/gani938/ICP2/blob/master/documentation/code.PNG)
