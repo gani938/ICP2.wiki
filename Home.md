@@ -1,5 +1,5 @@
 ### Pair Programmer URL
-https://github.com/Madhukar1268/ICP2
+https://github.com/Madhukar1268/icp2-
 
 ### Objective
 To create a single page web application. 
